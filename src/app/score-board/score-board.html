@@ -1,0 +1,54 @@
+<div class="stadium-bg">
+  <div class="card text-center">
+    
+    <h2>{{ appTitle }}</h2>
+
+    <div class="row mt-4">
+      <div class="col-md-4 mb-3">
+        <label>OVERS</label>
+        <input type="number" class="form-control" [value]="overs" readonly>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label>BALLS LEFT</label>
+        <input type="number" class="form-control" [value]="balls" readonly>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label>WICKETS</label>
+        <input type="number" class="form-control" [value]="wickets" readonly>
+      </div>
+    </div>
+
+    <hr>
+    <h5>START INNINGS</h5>
+
+    <div class="row mt-3">
+      <div class="col-md-4 mb-3">
+        <label>SET TARGET</label>
+        <input type="number" class="form-control" 
+               [(ngModel)]="target" 
+               (ngModelChange)="onTargetChange()" 
+               placeholder="Enter Target">
+      </div>
+      <div class="col-md-4 mb-3">
+        <label>NEED</label>
+        <input type="number" class="form-control" [value]="need" readonly>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label>CURRENT RUN</label>
+        <input type="number" class="form-control" [value]="currentRun" readonly>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col">
+        <button class="btn btn-primary m-2" (click)="addRun(0)">0-RUN</button>
+        <button class="btn btn-primary m-2" (click)="addRun(1)">1-RUN</button>
+        <button class="btn btn-primary m-2" (click)="addRun(2)">2-RUN</button>
+        <button class="btn btn-primary m-2" (click)="addRun(3)">3-RUN</button>
+        <button class="btn btn-primary m-2" (click)="addRun(4)">4-RUN</button>
+        <button class="btn btn-primary m-2" (click)="addRun(6)">6-RUN</button>
+      </div>
+    </div>
+
+  </div>
+</div>
